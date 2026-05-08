@@ -1,2 +1,6 @@
 Welcome to DevOps Lab 
+<<<<<<< HEAD
 Development Feature Added 
+=======
+"Testing Feature Added" 
+>>>>>>> testing
